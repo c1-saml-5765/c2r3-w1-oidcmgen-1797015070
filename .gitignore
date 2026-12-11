@@ -1,0 +1,31 @@
+# Numerous always-ignore extensions
+*.diff
+*.err
+*.orig
+*.log
+*.rej
+*.swo
+*.swp
+*.vi
+*~
+*.sass-cache
+
+# OS or Editor folders
+.DS_Store
+.cache
+.project
+.settings
+.tmproj
+nbproject
+Thumbs.db
+.idea
+
+# NPM packages folder.
+node_modules/
+
+# temporary files.
+tmp/
+__gh-pages-tmp__/
+
+# Build output (built in CI, published from there; no longer committed)
+dist/
